@@ -3,6 +3,11 @@
 *.d.ts
 node_modules
 
+tmp/
+
 # CDK asset staging directory
 .cdk.staging
 cdk.out
+
+# CDK environment-specific
+cdk.context.json
